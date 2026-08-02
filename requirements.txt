@@ -1,0 +1,28 @@
+# ============================================================================
+# Disease Prediction - INFERENCE / SERVING dependencies
+# ============================================================================
+# This is what the deployed API installs. For local analysis / notebooks see
+# requirements-dev.txt.
+#
+# WARNING: scikit-learn is pinned EXACTLY and must not be relaxed.
+# models/disease_pipeline.pkl was serialised by scikit-learn 1.6.1. Under a
+# newer scikit-learn the pickle fails outright with:
+#     AttributeError: Can't get attribute '_RemainderColsList' on
+#     sklearn.compose._column_transformer
+# This was a real, reproduced breakage - do not widen this pin.
+#
+# NOTE: keep this file pure ASCII. pip decodes requirements files using the
+# system locale (cp1252 on Windows), so non-ASCII characters break the install.
+scikit-learn==1.6.1
+
+# Pinned to 2.x on purpose - pandas 3.x changes the DataFrame internals that the
+# serialised ColumnTransformer relies on.
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+joblib==1.5.3
+
+# API layer
+fastapi==0.141.1
+uvicorn[standard]==0.52.1
+pydantic==2.13.4

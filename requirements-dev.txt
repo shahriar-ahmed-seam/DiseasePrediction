@@ -1,0 +1,14 @@
+# Development / training / analysis dependencies.
+# Serving only needs requirements.txt - this is a superset for notebooks & tests.
+#
+# Keep pure ASCII: pip decodes requirements using the system locale.
+-r requirements.txt
+
+xgboost==3.3.0
+shap==0.52.0
+matplotlib==3.11.1
+seaborn==0.13.2
+streamlit==1.60.0
+
+pytest==9.1.1
+httpx==0.28.1

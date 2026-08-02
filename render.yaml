@@ -1,0 +1,23 @@
+# Render blueprint for the disease prediction inference API.
+# Deploy: Render dashboard -> New -> Blueprint -> point at this repo.
+#
+# models/disease_pipeline.pkl was serialised by scikit-learn 1.6.1 and will not
+# unpickle under a newer minor version, so requirements.txt pins it exactly.
+services:
+  - type: web
+    name: seam-disease-prediction-api
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: uvicorn app.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.4
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: DISEASE
+        value: heart
+      - key: ALLOWED_ORIGINS
+        value: "*"

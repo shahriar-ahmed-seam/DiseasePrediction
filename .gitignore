@@ -1,0 +1,51 @@
+# ---- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Secrets (never commit) -------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---- Datasets ---------------------------------------------------------------
+# Data is downloaded by the training notebook / `python -m src.train`.
+data/
+!data/.gitkeep
+
+# ---- Model artifacts -------------------------------------------------------
+# Trained artifacts under models/ ARE committed on purpose: the deployed
+# inference service loads them at startup, so they must exist in the repo.
+# Intermediate/large formats we do NOT want are listed below.
+models/*.h5
+!models/model.weights.h5
+models/checkpoints/
+models/*.tflite
+*.pb
+saved_model/
+
+# ---- Notebooks --------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---- Frontend (Next.js) -----------------------------------------------------
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+frontend/.env*.local
+
+# ---- Tests / coverage -------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- OS / IDE ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

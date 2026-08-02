@@ -1,0 +1,38 @@
+{
+  "trained_at": "2026-07-12T15:22:10.146116+00:00",
+  "disease": "heart",
+  "target": "target",
+  "numeric_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak"
+  ],
+  "categorical_features": [
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "metrics": {
+    "roc_auc": 0.9363839285714286,
+    "pr_auc": 0.9100274067204897,
+    "f1": 0.8666666666666667,
+    "sensitivity_recall": 0.9285714285714286,
+    "threshold": 0.2973544973544973,
+    "cv_results": {
+      "logreg": 0.9020632700632703,
+      "rf": 0.8986423576423576,
+      "svm": 0.8888897768897769,
+      "xgb": 0.8747672327672327
+    },
+    "best_model": "logreg"
+  },
+  "version": "1.0.0",
+  "disclaimer": "Decision-support only. Not a medical diagnosis."
+}
