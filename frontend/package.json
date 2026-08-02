@@ -2,7 +2,7 @@
   "name": "seam-disease-prediction-web",
   "version": "1.0.0",
   "private": true,
-  "description": "Landing page + live inference UI for the CodeAlpha Cardiac Risk model.",
+  "description": "Landing page + live inference UI for the Cardiac Risk model.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

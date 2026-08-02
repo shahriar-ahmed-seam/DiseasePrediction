@@ -5,7 +5,6 @@ Turns thirteen clinical measurements into a **probability of angiographically
 significant coronary disease**, at a threshold deliberately tuned for
 **sensitivity** rather than accuracy.
 
-Built for the **CodeAlpha Machine Learning Internship** (Task 4).
 
 **[Live demo](https://seam-disease-prediction.vercel.app)** ·
 **[API docs](https://seam-disease-prediction-api.onrender.com/docs)** ·
@@ -257,4 +256,3 @@ MIT — see [LICENSE](./LICENSE).
 ## Author
 
 **Shahriar Ahmed Seam** · [GitHub](https://github.com/shahriar-ahmed-seam)
-Built for the CodeAlpha Machine Learning Internship.

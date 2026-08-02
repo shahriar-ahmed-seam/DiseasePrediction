@@ -17,7 +17,7 @@ from src import config
 from src.predict import get_predictor
 
 app = FastAPI(
-    title="CodeAlpha Disease Prediction API",
+    title="Disease Prediction API",
     description="Predict disease risk from structured patient data. "
     "DECISION-SUPPORT ONLY - not a medical diagnosis.",
     version="1.0.0",
@@ -99,4 +99,4 @@ def batch_predict(req: BatchRequest):
 
 @app.get("/")
 def root():
-    return {"message": "CodeAlpha Disease Prediction API. See /docs. Decision-support only."}
+    return {"message": "Disease Prediction API. See /docs. Decision-support only."}

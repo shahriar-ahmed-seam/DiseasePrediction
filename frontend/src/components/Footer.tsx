@@ -12,10 +12,10 @@ export function Footer() {
         <div className="flex flex-col gap-8 sm:flex-row sm:justify-between">
           <div>
             <p className="text-sm font-semibold text-ink-100">
-              CodeAlpha <span className="text-accent-400">/ Cardiac Risk</span>
+              <span className="text-accent-400">Cardiac Risk</span>
             </p>
             <p className="mt-2 max-w-md text-sm text-ink-500">
-              Built for the CodeAlpha Machine Learning internship by{" "}
+              Built by{" "}
               <a
                 href="https://github.com/shahriar-ahmed-seam"
                 target="_blank"

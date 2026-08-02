@@ -9,14 +9,14 @@ const inter = Inter({
   display: "swap",
 });
 
-const title = "Heart Disease Risk Prediction - CodeAlpha ML";
+const title = "Heart Disease Risk Prediction";
 const description =
   "A calibrated logistic-regression model scoring heart-disease risk from 13 clinical measurements, tuned for sensitivity. Decision support only, not a medical diagnosis.";
 
 export const metadata: Metadata = {
   title,
   description,
-  applicationName: "CodeAlpha Cardiac Risk",
+  applicationName: "Cardiac Risk",
   authors: [{ name: "Shahriar Ahmed Seam" }],
   keywords: [
     "heart disease",

@@ -40,8 +40,7 @@ export function Hero() {
 
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
         <span className="text-sm font-semibold tracking-tight text-ink-100">
-          CodeAlpha
-          <span className="text-accent-400"> / Cardiac Risk</span>
+          <span className="text-accent-400">Cardiac Risk</span>
         </span>
         <a
           href={REPO_URL}

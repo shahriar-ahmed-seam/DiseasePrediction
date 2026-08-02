@@ -15,9 +15,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import config  # noqa: E402
 from src.predict import get_predictor  # noqa: E402
 
-st.set_page_config(page_title="CodeAlpha Disease Prediction", page_icon="🩺", layout="centered")
+st.set_page_config(page_title="Disease Prediction", page_icon="🩺", layout="centered")
 st.title("🩺 Disease Prediction (Heart)")
-st.caption("CodeAlpha ML Internship · Task 4 — predict disease risk from patient data")
+st.caption("Predict disease risk from patient data")
 st.info("⚠️ Decision-support only. This is **not** a medical diagnosis.", icon="⚠️")
 
 if not config.MODEL_PATH.exists():
